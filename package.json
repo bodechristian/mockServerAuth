@@ -1,0 +1,21 @@
+{
+  "name": "mock-server-auth",
+  "version": "1.0.0",
+  "description": "A simple Node.js server that toggles between 401 and 200 responses",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "mock",
+    "server",
+    "auth",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "configcat-js-ssr": "^8.5.2",
+    "dotenv": "^17.2.3"
+  }
+}
